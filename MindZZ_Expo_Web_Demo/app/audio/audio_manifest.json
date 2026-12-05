@@ -1,0 +1,275 @@
+{
+ "schema": 1,
+ "version": "2026-12-02.1",
+ "app": "MindZZ v4.45.1-audio",
+ "rule_mn": "Апп зөвхөн enabled=true БА license_ok=true, файл, sha256 бүртгэлтэй мөрийг идэвхтэй карт болгоно. Аль нэг дууг нуух бол enabled-ийг false болгоход хангалттай (код өөрчлөхгүй). Шинэ бичлэг нэмэхдээ эх сурвалж, зохиогч, лиценз, нотолгоог бөглөнө.",
+ "items": [
+  {
+   "id": "rain-soft",
+   "category": "nature",
+   "title_mn": "Зөөлөн бороо",
+   "title_en": "Soft rain",
+   "desc_mn": "Тогтмол, зөөлөн шиврээ бороо",
+   "file": "rain-soft.m4a",
+   "sha256": "38413d2ffca2ec7ac4d964a9d014b8994d8d077b87ed7dbd42b7964969c01361",
+   "bytes": 925804,
+   "duration_sec": 75.0,
+   "format": "AAC-LC 96 kbps, 44.1 kHz, стерео, тасралтгүй давталт",
+   "loudness": {
+    "rms_dbfs": -27.0,
+    "peak_dbfs": -12.9
+   },
+   "source": "MindZZ-д зориулан программаар нийлэгжүүлсэн (procedural synthesis): санамсаргүй дуу чимээ + шүүлтүүр. Гуравдагч этгээдийн бичлэг, sample, дууны сан ашиглаагүй.",
+   "author": "Claude (Anthropic AI) — Грийн Жейд Клиникийн MindZZ ажлын хүрээнд, 2026-12-02",
+   "generator": {
+    "script": "gen_nature.py",
+    "script_sha256": "4c30cdb907dbc01b890c2077b8a1f0b07f053286c02966ccb2068bf2c1680e08",
+    "seed": 11
+   },
+   "license": "Гуравдагч этгээдийн эрхийн шаардлагагүй (бичлэг ашиглаагүй). Генераторын эх код хавсаргасан тул клиник дахин үүсгэх боломжтой. Attribution шаардлагагүй.",
+   "attribution_required": false,
+   "license_ok": true,
+   "license_evidence": "Энэ manifest + gen_nature.py (SHA-256 дээр) — эх үүсвэрийн бүрэн нотолгоо",
+   "owner_listen_review": "pending",
+   "enabled": true
+  },
+  {
+   "id": "ocean-waves",
+   "category": "nature",
+   "title_mn": "Далайн давалгаа",
+   "title_en": "Ocean waves",
+   "desc_mn": "Аажуу ирж, татрах давалгаа",
+   "file": "ocean-waves.m4a",
+   "sha256": "40ac9f3e168bfdfc543508429fc74e4505a183f211fa93a44213623f29ffc138",
+   "bytes": 916132,
+   "duration_sec": 75.0,
+   "format": "AAC-LC 96 kbps, 44.1 kHz, стерео, тасралтгүй давталт",
+   "loudness": {
+    "rms_dbfs": -27.0,
+    "peak_dbfs": -7.9
+   },
+   "source": "MindZZ-д зориулан программаар нийлэгжүүлсэн (procedural synthesis): санамсаргүй дуу чимээ + шүүлтүүр. Гуравдагч этгээдийн бичлэг, sample, дууны сан ашиглаагүй.",
+   "author": "Claude (Anthropic AI) — Грийн Жейд Клиникийн MindZZ ажлын хүрээнд, 2026-12-02",
+   "generator": {
+    "script": "gen_nature.py",
+    "script_sha256": "4c30cdb907dbc01b890c2077b8a1f0b07f053286c02966ccb2068bf2c1680e08",
+    "seed": 22
+   },
+   "license": "Гуравдагч этгээдийн эрхийн шаардлагагүй (бичлэг ашиглаагүй). Генераторын эх код хавсаргасан тул клиник дахин үүсгэх боломжтой. Attribution шаардлагагүй.",
+   "attribution_required": false,
+   "license_ok": true,
+   "license_evidence": "Энэ manifest + gen_nature.py (SHA-256 дээр) — эх үүсвэрийн бүрэн нотолгоо",
+   "owner_listen_review": "pending",
+   "enabled": true
+  },
+  {
+   "id": "forest-calm",
+   "category": "nature",
+   "title_mn": "Ой модны намуухан чимээ",
+   "title_en": "Calm forest",
+   "desc_mn": "Навчны сэмээр шаржигнах чимээ, алсын шувуу",
+   "file": "forest-calm.m4a",
+   "sha256": "122e58481ae1d5874784c19678080e19342e80083bb9761ff35a4f4cc8bb44d4",
+   "bytes": 918595,
+   "duration_sec": 75.0,
+   "format": "AAC-LC 96 kbps, 44.1 kHz, стерео, тасралтгүй давталт",
+   "loudness": {
+    "rms_dbfs": -27.0,
+    "peak_dbfs": -11.7
+   },
+   "source": "MindZZ-д зориулан программаар нийлэгжүүлсэн (procedural synthesis): санамсаргүй дуу чимээ + шүүлтүүр. Гуравдагч этгээдийн бичлэг, sample, дууны сан ашиглаагүй.",
+   "author": "Claude (Anthropic AI) — Грийн Жейд Клиникийн MindZZ ажлын хүрээнд, 2026-12-02",
+   "generator": {
+    "script": "gen_nature.py",
+    "script_sha256": "4c30cdb907dbc01b890c2077b8a1f0b07f053286c02966ccb2068bf2c1680e08",
+    "seed": 33
+   },
+   "license": "Гуравдагч этгээдийн эрхийн шаардлагагүй (бичлэг ашиглаагүй). Генераторын эх код хавсаргасан тул клиник дахин үүсгэх боломжтой. Attribution шаардлагагүй.",
+   "attribution_required": false,
+   "license_ok": true,
+   "license_evidence": "Энэ manifest + gen_nature.py (SHA-256 дээр) — эх үүсвэрийн бүрэн нотолгоо",
+   "owner_listen_review": "pending",
+   "enabled": true
+  },
+  {
+   "id": "stream",
+   "category": "nature",
+   "title_mn": "Горхины урсгал",
+   "title_en": "Stream",
+   "desc_mn": "Жижиг горхины бөмбөлөгтэй урсгал",
+   "file": "stream.m4a",
+   "sha256": "938f695be98efff1cfd19c7d3e87248cdc6a84c97eb5dcce67675559ead2aa90",
+   "bytes": 916894,
+   "duration_sec": 75.0,
+   "format": "AAC-LC 96 kbps, 44.1 kHz, стерео, тасралтгүй давталт",
+   "loudness": {
+    "rms_dbfs": -27.0,
+    "peak_dbfs": -12.1
+   },
+   "source": "MindZZ-д зориулан программаар нийлэгжүүлсэн (procedural synthesis): санамсаргүй дуу чимээ + шүүлтүүр. Гуравдагч этгээдийн бичлэг, sample, дууны сан ашиглаагүй.",
+   "author": "Claude (Anthropic AI) — Грийн Жейд Клиникийн MindZZ ажлын хүрээнд, 2026-12-02",
+   "generator": {
+    "script": "gen_nature.py",
+    "script_sha256": "4c30cdb907dbc01b890c2077b8a1f0b07f053286c02966ccb2068bf2c1680e08",
+    "seed": 44
+   },
+   "license": "Гуравдагч этгээдийн эрхийн шаардлагагүй (бичлэг ашиглаагүй). Генераторын эх код хавсаргасан тул клиник дахин үүсгэх боломжтой. Attribution шаардлагагүй.",
+   "attribution_required": false,
+   "license_ok": true,
+   "license_evidence": "Энэ manifest + gen_nature.py (SHA-256 дээр) — эх үүсвэрийн бүрэн нотолгоо",
+   "owner_listen_review": "pending",
+   "enabled": true
+  },
+  {
+   "id": "wind-soft",
+   "category": "nature",
+   "title_mn": "Салхи",
+   "title_en": "Soft wind",
+   "desc_mn": "Намуухан, жигд үлээх салхи",
+   "file": "wind-soft.m4a",
+   "sha256": "bbec23263e00e8a1ca2f681e8f30f9e57a181cb6010b5c2a15f26f5f8f22e715",
+   "bytes": 918734,
+   "duration_sec": 75.0,
+   "format": "AAC-LC 96 kbps, 44.1 kHz, стерео, тасралтгүй давталт",
+   "loudness": {
+    "rms_dbfs": -27.0,
+    "peak_dbfs": -9.8
+   },
+   "source": "MindZZ-д зориулан программаар нийлэгжүүлсэн (procedural synthesis): санамсаргүй дуу чимээ + шүүлтүүр. Гуравдагч этгээдийн бичлэг, sample, дууны сан ашиглаагүй.",
+   "author": "Claude (Anthropic AI) — Грийн Жейд Клиникийн MindZZ ажлын хүрээнд, 2026-12-02",
+   "generator": {
+    "script": "gen_nature.py",
+    "script_sha256": "4c30cdb907dbc01b890c2077b8a1f0b07f053286c02966ccb2068bf2c1680e08",
+    "seed": 55
+   },
+   "license": "Гуравдагч этгээдийн эрхийн шаардлагагүй (бичлэг ашиглаагүй). Генераторын эх код хавсаргасан тул клиник дахин үүсгэх боломжтой. Attribution шаардлагагүй.",
+   "attribution_required": false,
+   "license_ok": true,
+   "license_evidence": "Энэ manifest + gen_nature.py (SHA-256 дээр) — эх үүсвэрийн бүрэн нотолгоо",
+   "owner_listen_review": "pending",
+   "enabled": true
+  },
+  {
+   "id": "fire-crackling",
+   "category": "nature",
+   "title_mn": "Ил гал",
+   "title_en": "Crackling fire",
+   "desc_mn": "Галын нам гүн дүрэлзэл, зөөлөн шаржигнал (огцом тас чимээгүй)",
+   "file": "fire-crackling.m4a",
+   "sha256": "25675033f8b3d6450d0bdc02f90e5076176a3680dcad24029f0f8ce0d1e15006",
+   "bytes": 925010,
+   "duration_sec": 75.0,
+   "format": "AAC-LC 96 kbps, 44.1 kHz, стерео, тасралтгүй давталт",
+   "loudness": {
+    "rms_dbfs": -27.0,
+    "peak_dbfs": -13.2
+   },
+   "source": "MindZZ-д зориулан программаар нийлэгжүүлсэн (procedural synthesis): санамсаргүй дуу чимээ + шүүлтүүр. Гуравдагч этгээдийн бичлэг, sample, дууны сан ашиглаагүй.",
+   "author": "Claude (Anthropic AI) — Грийн Жейд Клиникийн MindZZ ажлын хүрээнд, 2026-12-02",
+   "generator": {
+    "script": "gen_nature.py",
+    "script_sha256": "4c30cdb907dbc01b890c2077b8a1f0b07f053286c02966ccb2068bf2c1680e08",
+    "seed": 66
+   },
+   "license": "Гуравдагч этгээдийн эрхийн шаардлагагүй (бичлэг ашиглаагүй). Генераторын эх код хавсаргасан тул клиник дахин үүсгэх боломжтой. Attribution шаардлагагүй.",
+   "attribution_required": false,
+   "license_ok": true,
+   "license_evidence": "Энэ manifest + gen_nature.py (SHA-256 дээр) — эх үүсвэрийн бүрэн нотолгоо",
+   "owner_listen_review": "pending",
+   "enabled": true
+  }
+ ],
+ "not_available": [
+  {
+   "id": "music-violin",
+   "category": "music",
+   "title_mn": "Намуухан хийл",
+   "title_en": "Soft Violin",
+   "status": "missing",
+   "reason": "Лицензтэй бичлэг алга. Хийл, саксафоныг программаар нийлэгжүүлэхэд байгалийн бус дуу гарах тул ашиглаагүй.",
+   "needed": "Арилжааны апп-д ашиглах, хувиргах, түгээх эрхтэй (эсвэл захиалгаар бүтээсэн) үггүй, бөмбөргүй, огцом динамикгүй бичлэг + лицензийн баримт",
+   "enabled": false,
+   "license_ok": false
+  },
+  {
+   "id": "music-saxophone",
+   "category": "music",
+   "title_mn": "Зөөлөн саксафон",
+   "title_en": "Soft Saxophone",
+   "status": "missing",
+   "reason": "Лицензтэй бичлэг алга.",
+   "needed": "Дээрхтэй адил",
+   "enabled": false,
+   "license_ok": false
+  },
+  {
+   "id": "mix-violin-rain",
+   "category": "mix",
+   "title_mn": "Хийл + бороо",
+   "status": "blocked_by_music",
+   "enabled": false,
+   "license_ok": false
+  },
+  {
+   "id": "mix-violin-fire",
+   "category": "mix",
+   "title_mn": "Хийл + ил гал",
+   "status": "blocked_by_music",
+   "enabled": false,
+   "license_ok": false
+  },
+  {
+   "id": "mix-sax-ocean",
+   "category": "mix",
+   "title_mn": "Саксафон + далай",
+   "status": "blocked_by_music",
+   "enabled": false,
+   "license_ok": false
+  },
+  {
+   "id": "mix-sax-fire",
+   "category": "mix",
+   "title_mn": "Саксафон + ил гал",
+   "status": "blocked_by_music",
+   "enabled": false,
+   "license_ok": false
+  },
+  {
+   "id": "guided-breath-46",
+   "category": "guided",
+   "title_mn": "4/6 хэмнэлтэй амьсгалын дасгал (монгол хэлээр)",
+   "status": "missing",
+   "reason": "Монгол хэлний клиникийн хянасан дуу бичлэг алга.",
+   "needed": "Клиникийн баталсан эх бичвэр + мэргэжлийн дуу бичлэг + клиникийн хяналтын шийдвэр",
+   "enabled": false,
+   "license_ok": false
+  },
+  {
+   "id": "guided-pmr",
+   "category": "guided",
+   "title_mn": "Булчин аажмаар суллах (PMR)",
+   "status": "missing",
+   "reason": "Дээрхтэй адил",
+   "enabled": false,
+   "license_ok": false
+  },
+  {
+   "id": "guided-breath-focus",
+   "category": "guided",
+   "title_mn": "Амьсгалдаа анхаарах бясалгал",
+   "status": "missing",
+   "reason": "Дээрхтэй адил",
+   "enabled": false,
+   "license_ok": false
+  },
+  {
+   "id": "guided-self-compassion",
+   "category": "guided",
+   "title_mn": "Өөрийгөө энэрэх богино дасгал",
+   "status": "missing",
+   "reason": "Дээрхтэй адил",
+   "enabled": false,
+   "license_ok": false
+  }
+ ]
+}
